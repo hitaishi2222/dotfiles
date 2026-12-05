@@ -5,8 +5,8 @@ configuration {
 }
 
 * {
-    background-color: #36393A;
-    text-color: #A79590;
+    background-color: #454346;
+    text-color: #A8A89E;
     border: 1px;
     border-radius: 20px;
 }
@@ -37,7 +37,7 @@ inputbar {
 
 element {
     enabled: true;
-    text-color: #A79590;
+    text-color: #A8A89E;
     cursor: pointer;
     padding: 5px;
 }
@@ -52,8 +52,8 @@ element-text {
 }
 
 element selected {
-    background-color: #9A6F81;
-    text-color: #36393A;
+    background-color: #B27463;
+    text-color: #454346;
 }
 
 

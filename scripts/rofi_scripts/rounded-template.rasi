@@ -2,14 +2,14 @@
 /* Author: Newman Sanchez (https://github.com/newmanls) */
 
 * {
-    bg0: #9A6F81;
-    bg1: #65889B;
-    bg2: #72809C;
-    bg3: #AF6985;
-    fg0: #36393A;
-    fg1: #EFD6CD;
-    fg2: #EFD6CD;
-    fg3: #66505C;
+    bg0: #B27463;
+    bg1: #B4824F;
+    bg2: #8F8166;
+    bg3: #D06448;
+    fg0: #454346;
+    fg1: #F0F0E2;
+    fg2: #F0F0E2;
+    fg3: #4D4951;
 
     font: "JetBrainsMono NL 13";
 

@@ -20,6 +20,9 @@ SELECTED=$(find "$WALLPAPER_DIR" -type f \( -iname '*.jpg' -o -iname '*.png' \) 
 # If a file was selected, set it as wallpaper
 if [ -n "$SELECTED" ]; then
     wallust run $SELECTED
+    # wallust just rewrote ~/.config/noctalia/palettes/Wallust.json (custom palette).
+    # Ask the running Noctalia to re-resolve so the shell picks up the new colors.
+    command -v noctalia >/dev/null 2>&1 && noctalia msg config-reload >/dev/null 2>&1
     sed -i "s#$OLD#$SELECTED#g" "$CONFIG_FILE"
     sed -i "s#$OLDH#$SELECTED#g" "$HYPRLOCK_FILE"
     sed -i '' $WAYBAR
